@@ -1,5 +1,5 @@
 import React from "react";
-import logo from "../logo.png";
+import logo from "./logo.png";
 
 export default function App() {
   const containerStyle = {
